@@ -1,0 +1,207 @@
+# depslib dependency file v1.0
+1696538057 source:c:\facultad\ayda ii\tpespecial\main.cpp
+	<iostream>
+	<fstream>
+	<iostream>
+	<map>
+	<aeropuerto.h>
+	<Grafo.h>
+	<ruta.h>
+
+1696538057 c:\facultad\ayda ii\tpespecial\include\aeropuerto.h
+	<string.h>
+
+1696531324 c:\facultad\ayda ii\tpespecial\include\grafo.h
+	<iostream>
+	<list>
+	<map>
+	<cassert>
+
+1696537820 c:\facultad\ayda ii\tpespecial\include\ruta.h
+	<cassert>
+	<string>
+
+1697468450 source:c:\users\usuario\documents\ayda\proyectos cb\ayda ii\tpespecial\main.cpp
+	<iostream>
+	<fstream>
+	<iostream>
+	<map>
+	<aeropuerto.h>
+	<Grafo.h>
+	<ruta.h>
+	<Reserva.h>
+	<set>
+
+1697450334 c:\users\usuario\documents\ayda\proyectos cb\ayda ii\tpespecial\include\aeropuerto.h
+	<string.h>
+
+1697465678 c:\users\usuario\documents\ayda\proyectos cb\ayda ii\tpespecial\include\grafo.h
+	<iostream>
+	<list>
+	<map>
+	<cassert>
+
+1697468078 c:\users\usuario\documents\ayda\proyectos cb\ayda ii\tpespecial\include\ruta.h
+	<cassert>
+	<string>
+
+1697467263 c:\users\usuario\documents\ayda\proyectos cb\ayda ii\tpespecial\include\reserva.h
+
+1697743002 source:c:\facultad\ayda ii\tpespecialunico\tpespecial\main.cpp
+	<iostream>
+	<fstream>
+	<iostream>
+	<map>
+	<aeropuerto.h>
+	<Grafo.h>
+	<ruta.h>
+	<Reserva.h>
+	<set>
+
+1697469052 c:\facultad\ayda ii\tpespecialunico\tpespecial\include\aeropuerto.h
+	<string.h>
+
+1697469052 c:\facultad\ayda ii\tpespecialunico\tpespecial\include\grafo.h
+	<iostream>
+	<list>
+	<map>
+	<cassert>
+
+1697469052 c:\facultad\ayda ii\tpespecialunico\tpespecial\include\ruta.h
+	<cassert>
+	<string>
+
+1697469052 c:\facultad\ayda ii\tpespecialunico\tpespecial\include\reserva.h
+
+1697750101 source:c:\users\usuario\documents\ayda\proyectos cb\ayda ii\19-10-23\tpespecial\main.cpp
+	<iostream>
+	<fstream>
+	<iostream>
+	<map>
+	<aeropuerto.h>
+	<Grafo.h>
+	<ruta.h>
+	<Reserva.h>
+	<set>
+	<utility>
+
+1697454652 c:\users\usuario\documents\ayda\proyectos cb\ayda ii\19-10-23\tpespecial\include\aeropuerto.h
+	<string.h>
+
+1697454652 c:\users\usuario\documents\ayda\proyectos cb\ayda ii\19-10-23\tpespecial\include\grafo.h
+	<iostream>
+	<list>
+	<map>
+	<cassert>
+
+1697745768 c:\users\usuario\documents\ayda\proyectos cb\ayda ii\19-10-23\tpespecial\include\ruta.h
+	<cassert>
+	<string>
+
+1697454652 c:\users\usuario\documents\ayda\proyectos cb\ayda ii\19-10-23\tpespecial\include\reserva.h
+
+1697751334 source:c:\facultad\ayda ii\tpespecialunico\tpespecial\tpespecial\main.cpp
+	<iostream>
+	<fstream>
+	<iostream>
+	<map>
+	<aeropuerto.h>
+	<Grafo.h>
+	<ruta.h>
+	<Reserva.h>
+	<set>
+	<utility>
+
+1697750771 c:\facultad\ayda ii\tpespecialunico\tpespecial\tpespecial\include\aeropuerto.h
+	<string.h>
+
+1697750771 c:\facultad\ayda ii\tpespecialunico\tpespecial\tpespecial\include\grafo.h
+	<iostream>
+	<list>
+	<map>
+	<cassert>
+
+1697750771 c:\facultad\ayda ii\tpespecialunico\tpespecial\tpespecial\include\ruta.h
+	<cassert>
+	<string>
+
+1697750771 c:\facultad\ayda ii\tpespecialunico\tpespecial\tpespecial\include\reserva.h
+
+1698508713 source:c:\users\usuario\documents\ayda\proyectos cb\ayda ii\tpespecial\tpespecial\main.cpp
+	<iostream>
+	<fstream>
+	<map>
+	<aeropuerto.h>
+	<Grafo.h>
+	<ruta.h>
+	<Reserva.h>
+	<set>
+	<utility>
+
+1697736370 c:\users\usuario\documents\ayda\proyectos cb\ayda ii\tpespecial\tpespecial\include\aeropuerto.h
+	<string.h>
+
+1698352620 c:\users\usuario\documents\ayda\proyectos cb\ayda ii\tpespecial\tpespecial\include\grafo.h
+	<iostream>
+	<list>
+	<map>
+	<cassert>
+
+1697736370 c:\users\usuario\documents\ayda\proyectos cb\ayda ii\tpespecial\tpespecial\include\ruta.h
+	<cassert>
+	<string>
+
+1697736370 c:\users\usuario\documents\ayda\proyectos cb\ayda ii\tpespecial\tpespecial\include\reserva.h
+
+1698950686 source:c:\facultad\ayda ii\tpespecialunico\tpe\tpe (no final pero casi que casi)\tpespecial\main.cpp
+	<iostream>
+	<fstream>
+	<map>
+	<aeropuerto.h>
+	<Grafo.h>
+	<ruta.h>
+	<Reserva.h>
+	<set>
+	<utility>
+
+1698525096 c:\facultad\ayda ii\tpespecialunico\tpe\tpe (no final pero casi que casi)\tpespecial\include\aeropuerto.h
+	<string.h>
+
+1698525096 c:\facultad\ayda ii\tpespecialunico\tpe\tpe (no final pero casi que casi)\tpespecial\include\grafo.h
+	<iostream>
+	<list>
+	<map>
+	<cassert>
+
+1698525096 c:\facultad\ayda ii\tpespecialunico\tpe\tpe (no final pero casi que casi)\tpespecial\include\ruta.h
+	<cassert>
+	<string>
+
+1698525096 c:\facultad\ayda ii\tpespecialunico\tpe\tpe (no final pero casi que casi)\tpespecial\include\reserva.h
+
+1698953479 source:c:\users\usuario\documents\ayda\proyectos cb\ayda ii\tpespecial - copy\main.cpp
+	<iostream>
+	<fstream>
+	<map>
+	<aeropuerto.h>
+	<Grafo.h>
+	<ruta.h>
+	<Reserva.h>
+	<set>
+	<utility>
+
+1698525098 c:\users\usuario\documents\ayda\proyectos cb\ayda ii\tpespecial - copy\include\aeropuerto.h
+	<string.h>
+
+1698525098 c:\users\usuario\documents\ayda\proyectos cb\ayda ii\tpespecial - copy\include\grafo.h
+	<iostream>
+	<list>
+	<map>
+	<cassert>
+
+1698525098 c:\users\usuario\documents\ayda\proyectos cb\ayda ii\tpespecial - copy\include\ruta.h
+	<cassert>
+	<string>
+
+1698525098 c:\users\usuario\documents\ayda\proyectos cb\ayda ii\tpespecial - copy\include\reserva.h
+
